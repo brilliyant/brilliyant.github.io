@@ -262,6 +262,12 @@ hr {
     border-top: 1px solid rgb(var(--line));
 }
 
+.legal-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
 .site-footer {
     display: flex;
     flex-wrap: wrap;

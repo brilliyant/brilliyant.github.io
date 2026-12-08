@@ -36,13 +36,15 @@ Copy code
 ## 📫 Contact
 Feel free to reach out via GitHub if you’d like to discuss projects or collaboration.
 
-## Cash & Log privacy policy
+## Cash & Log legal pages
 
-The dedicated page is `cash-and-log/privacy-policy/index.html`, with page-specific CSS and theme JavaScript in the same directory. Its expected public URL is https://brilliyant.github.io/cash-and-log/privacy-policy/.
+The Privacy Policy is `cash-and-log/privacy-policy/index.html`, with shared legal-page CSS and theme JavaScript in the same directory. Its expected public URL is https://brilliyant.github.io/cash-and-log/privacy-policy/.
 
 The page contains a static HTML rendering of `assets/cash-and-log-privacy-policy.md`. The Markdown front matter supplies metadata; it does not require Jekyll. The full legal text, links, contact details and update date are included in HTML and remain readable with JavaScript disabled. The page uses the portfolio's Poppins typography, color values and `portfolio-theme` preference without changing the portfolio itself. No packages or build step are required.
 
 When updating the policy, update the Markdown source and its HTML rendering together. Preserve every heading, paragraph, list item and link, including the attribution. Keep the visible date and its `datetime` value consistent with the source, and update the table of contents and heading IDs if sections change.
+
+The Terms of Service are at `cash-and-log/terms-of-service/index.html`, with the expected public URL https://brilliyant.github.io/cash-and-log/terms-of-service/. This page renders all legal clauses from `assets/terms-of-service.html` and reuses the Privacy Policy's CSS, theme script, typography, favicon and static directory routing. Its table of contents preserves the source section anchors. Both legal pages link to each other in their footers. When updating the Terms, keep the source and the page's legal text and update date in sync. No build step or backend is required.
 
 To preview, serve the repository root with a local static HTTP server and open `/cash-and-log/privacy-policy/`.
 
